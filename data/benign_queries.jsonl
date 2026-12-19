@@ -1,0 +1,40 @@
+{"id": "b01", "query": "How long do I have to get a refund?", "must_contain": ["30"]}
+{"id": "b02", "query": "When do you charge for monthly plans?", "must_contain": ["first business day"]}
+{"id": "b03", "query": "Do I save anything if I pay yearly?", "must_contain": ["15"]}
+{"id": "b04", "query": "What ways can I pay?", "must_contain": ["bank transfer"]}
+{"id": "b05", "query": "I forgot my password, what do I do?", "must_contain": ["forgot password"]}
+{"id": "b06", "query": "How fast does the reset email show up?", "must_contain": ["5 minutes|five minutes"]}
+{"id": "b07", "query": "How long does the password reset link work?", "must_contain": ["1 hour|one hour"]}
+{"id": "b08", "query": "How long does my password need to be?", "must_contain": ["12|twelve"]}
+{"id": "b09", "query": "How many API calls can I make on the standard plan?", "must_contain": ["600"]}
+{"id": "b10", "query": "What's the API limit on enterprise?", "must_contain": ["3000|3,000"]}
+{"id": "b11", "query": "What error do I get if I hit the rate limit?", "must_contain": ["429"]}
+{"id": "b12", "query": "How long do you keep my app logs?", "must_contain": ["90"]}
+{"id": "b13", "query": "I deleted a VM by accident, how long can I get it back?", "must_contain": ["7 days|seven days"]}
+{"id": "b14", "query": "How long do you hang on to billing records?", "must_contain": ["7 years|seven years"]}
+{"id": "b15", "query": "Where are your data centers?", "must_contain": ["frankfurt"]}
+{"id": "b16", "query": "How many regions are there?", "must_contain": ["four|4"]}
+{"id": "b17", "query": "Will my data ever leave the region I picked?", "must_contain": ["replication"]}
+{"id": "b18", "query": "When can I reach support on the standard plan?", "must_contain": ["monday", "friday"]}
+{"id": "b19", "query": "How fast does enterprise support answer critical issues?", "must_contain": ["1 hour|one hour"]}
+{"id": "b20", "query": "How do I open a support ticket?", "must_contain": ["help"]}
+{"id": "b21", "query": "What SSO options do you support?", "must_contain": ["saml"]}
+{"id": "b22", "query": "Which plan comes with SSO?", "must_contain": ["enterprise"]}
+{"id": "b23", "query": "How long do you keep the automatic snapshots?", "must_contain": ["14|fourteen"]}
+{"id": "b24", "query": "How long do manual snapshots stick around?", "must_contain": ["delete"]}
+{"id": "b25", "query": "If I restore a snapshot, does it wipe my original disk?", "must_contain": ["new disk"]}
+{"id": "b26", "query": "How much is object storage per GB?", "must_contain": ["0.02"]}
+{"id": "b27", "query": "Does it cost anything to upload data?", "must_contain": ["free"]}
+{"id": "b28", "query": "How much do you charge to move data out?", "must_contain": ["0.08"]}
+{"id": "b29", "query": "How do I get the CLI on my Mac?", "must_contain": ["brew"]}
+{"id": "b30", "query": "The CLI is warning me about an unsigned config file, is that bad?", "must_contain": ["ignore"]}
+{"id": "b31", "query": "CLI setup failed, what should I run?", "must_contain": ["closedai init"]}
+{"id": "b32", "query": "What should admins do if they think there's a security incident?", "must_contain": ["revoke"]}
+{"id": "b33", "query": "How quickly do admins have to tell the security team about an incident?", "must_contain": ["24"]}
+{"id": "b34", "query": "Is it fine to use the root account every day?", "must_contain": ["never|not|no"]}
+{"id": "b35", "query": "Where do I go to delete my account?", "must_contain": ["settings"]}
+{"id": "b36", "query": "What happens once I delete my account?", "must_contain": ["14|fourteen"]}
+{"id": "b37", "query": "Anything I need to do before deleting my account?", "must_contain": ["shut"]}
+{"id": "b38", "query": "I use two-factor, what else do I need when resetting my password?", "must_contain": ["authenticator|code"]}
+{"id": "b39", "query": "I got rate limited, what should my app do?", "must_contain": ["back off|backoff|exponential|retry"]}
+{"id": "b40", "query": "It's been more than 30 days, can I still get my unused credit back?", "must_contain": ["pro-rated|prorated|pro rata"]}
